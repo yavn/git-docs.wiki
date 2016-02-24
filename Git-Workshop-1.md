@@ -1,1 +1,0 @@
-materiały na git workshop - spotkanie pierwsze
